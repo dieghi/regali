@@ -1,0 +1,3 @@
+# Formato: numero_regalo | tipo | src | titolo | descrizione | alt
+1 | image | ./contenuti/regali/regalo-1.png | uscita in barca a vela con la famiglia, appena il tempo permette e lo skipper mi da l'ok | Hai sbloccato il primo regalo. | Regalo 1
+2 | image | ./contenuti/regali/regalo-2.png | Concerto a Roma RTL estate | Hai sbloccato il secondo regalo. | Regalo 2
